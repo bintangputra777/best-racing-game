@@ -1,0 +1,36 @@
+/* Apex Ridge Grand Prix - page shell. The game itself is drawn on the canvas;
+   this stylesheet only frames it on a dark backdrop. */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  background: #0b0f14 radial-gradient(120% 90% at 50% 0%, #16202c 0%, #0b0f14 60%);
+  overflow: hidden;
+}
+
+#stage {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+canvas#game {
+  display: block;
+  background: #20301c;
+  border-radius: 10px;
+  box-shadow:
+    0 24px 70px rgba(0, 0, 0, 0.65),
+    0 0 0 1px rgba(255, 255, 255, 0.08),
+    0 0 90px rgba(64, 140, 255, 0.12);
+  cursor: pointer;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
